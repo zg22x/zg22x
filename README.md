@@ -43,6 +43,96 @@
 
 <br/>
 <br/>
+
+<h2 align="center">
+  <img src="/imgs/title3.png" width="25" />
+  <em> Featured Projects </em>
+</h2>
+
+<p align="center">
+  A selection of projects I've been building and exploring.
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">DOT Language</h3>
+      <p align="center">
+        A minimalist general-purpose programming language with dedicated development modes for apps, web, and games.
+      </p>
+      <p align="center">
+        <a href="https://github.com/zg22x/DOT">
+          <img src="https://img.shields.io/badge/View%20Project-000000?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">NEST Browser</h3>
+      <p align="center">
+        A privacy-focused desktop browser featuring isolated workspaces, tracker blocking, and privacy controls.
+      </p>
+      <p align="center">
+        <a href="https://github.com/zg22x/Nest">
+          <img src="https://img.shields.io/badge/View%20Project-000000?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Flux Labs</h3>
+      <p align="center">
+        A modern agency website showcasing digital services through responsive layouts, smooth scrolling, and interactive animations.
+      </p>
+      <p align="center">
+        <a href="https://github.com/zg22x/flux-labs">
+          <img src="https://img.shields.io/badge/View%20Project-000000?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+        <a href="https://flux-labs-dz.netlify.app/">
+          <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Volo</h3>
+      <p align="center">
+        An immersive flight-booking website concept with a 3D aircraft, cinematic motion, and scroll-driven storytelling.
+      </p>
+      <p align="center">
+        <a href="https://github.com/zg22x/volo">
+          <img src="https://img.shields.io/badge/View%20Project-000000?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Gym Management System</h3>
+      <p align="center">
+        A multi-tenant gym management platform with membership administration, subscription tracking, and a member portal.
+      </p>
+      <p align="center">
+        <a href="https://github.com/zg22x/Gym-Management-System">
+          <img src="https://img.shields.io/badge/View%20Project-000000?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">More Projects</h3>
+      <p align="center">
+        Explore my GitHub repositories to see more experiments, tools, and development projects.
+      </p>
+      <p align="center">
+        <a href="https://github.com/zg22x?tab=repositories">
+          <img src="https://img.shields.io/badge/All%20Repositories-000000?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <h2 align="center"> <img src="/imgs/title2.png" width="25"/> <em> Technologies </em> </h2>
 
 <p align="center">
@@ -78,7 +168,3 @@
     alt="GitHub Activity Graph"
   />
 </div>
-
-
-
-
